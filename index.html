@@ -832,7 +832,7 @@ $('cancelCrop').addEventListener('click',()=>{
 });
 
 // ===== ROTATE =====
-document.querySelectorAll('.rotate-btn').forEach(btn=>{
+document.querySelectorAll('[data-rotate]').forEach(btn=>{
   btn.addEventListener('click',()=>{
     S.angle=(S.angle+parseInt(btn.dataset.rotate))%360;
     if(S.img)runCompression();
